@@ -15,7 +15,7 @@ const DataForm = ({ initialData = {}, onSubmit, submitting = false, onClose }) =
 
   const handleSubmit = (e) => {
     e.preventDefault()
-    onSubmit && onSubmit(form) // Enviamos el payload limpio directo a Products.jsx
+    onSubmit && onSubmit(form) 
   }
 
   const overlayRef = useRef(null)

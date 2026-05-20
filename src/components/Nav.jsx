@@ -6,7 +6,7 @@ const Nav = () => {
   <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
     <div className="flex h-16 items-center justify-between">
       <div className="text-base font-bold text-slate-100 tracking-tight">
-        Datos Doakes
+        Publicaciones de la gente :O
       </div>
       <ul className="flex space-x-6 text-sm font-medium">
         <li>
@@ -22,7 +22,7 @@ const Nav = () => {
             to="/data" 
             className="text-slate-300 hover:text-emerald-400 transition duration-150 ease-in-out"
           >
-            Datos
+            Publicaciones
           </Link>
         </li>
       </ul>

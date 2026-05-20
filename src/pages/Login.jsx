@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router'
-
+//LOGIN SACADO DE UN COMPONENTE GRATUITO DE TAILWIND (Se puede verificar en sus componentes xd, solo lo adapte)
 const users = [
   {
     id: 1,
